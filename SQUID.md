@@ -7,14 +7,24 @@ Puertos recomendados para SQUID :
 * 3128
 
 
-Reinicio manual :
+## Reiniciar / Detener / Iniciar Manualmente Squid
 
-service squid restart
+`service squid restart`
 
 Detener:
 
-service squid stop
+`service squid stop`
 
 Iniciar:
 
-service squid start
+`service squid start`
+
+## Config Path
+
+Ubuntu 14: 
+
+`/etc/squid3/squid.conf ` 
+
+Ubuntu 16+:
+
+`/etc/squid/squid.conf`
